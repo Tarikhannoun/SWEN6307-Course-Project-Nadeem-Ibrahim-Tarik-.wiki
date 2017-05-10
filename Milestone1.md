@@ -7,6 +7,7 @@ Our deliverable for the first Milestone (Service interface implementation: inter
 3- Apache Server  - LAN Middleware 2 (Code, WSDL, sampile data) 
 
 Note:
+
 Web server1 (simulate Public DMZ) (Middleware1): built on JBoss, use SOAP technology and return XML format
 
 
